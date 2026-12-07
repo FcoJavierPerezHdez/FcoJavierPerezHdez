@@ -3,7 +3,7 @@
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="./assets/banner-github.png" width="100%" alt="FcoJavierPerezHdez - Developer & AI" />
+  <img src="./banner-github.png" width="100%" alt="FcoJavierPerezHdez - Developer & AI" />
 </p>
 
 <p align="center">
