@@ -1,66 +1,351 @@
-<!-- ===================================================================== -->
-<!--  PERFIL DE GITHUB DE FRANCISCO JAVIER PÉREZ HERNÁNDEZ                 -->
-<!--  Repositorio: FcoJavierPerezHdez / FcoJavierPerezHdez                 -->
-<!--  Nota: Busca los comentarios "EDITABLE" para personalizar tus enlaces -->
-<!--  de LinkedIn, Correo y los slugs exactos de tus repositorios.         -->
-<!-- ===================================================================== -->
+<!-- ===================================================== -->
+<!--                   PROFILE HEADER                       -->
+<!-- ===================================================== -->
 
-<div align="center">
+<p align="center">
+  <img src="./assets/banner-github.png" width="100%" alt="FcoJavierPerezHdez - Developer & AI" />
+</p>
 
-  <!-- BANNER SUPERIOR TECNOLÓGICO -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:3b0764,70:1d4ed8,100:06b6d4&height=230&section=header&text=Francisco%20Javier%20P%C3%A9rez&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SysAdmin%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20AI%20%26%20Big%20Data&descSize=17&descAlignY=60&descColor=38bdf8&animation=fadeIn" alt="Banner de Francisco Javier Pérez" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=SMR+%E2%86%92+ASIR+%E2%86%92+AI+%26+Big+Data;System+Administration+%7C+Development;Artificial+Intelligence+%7C+Data+Analysis;Always+learning.+Always+building." alt="Typing SVG" />
+</p>
 
-  <!-- ANIMACIÓN DE TEXTO TIPO TERMINAL -->
+<h1 align="center">¡Hola! Soy Francisco Javier 👋</h1>
+
+<h3 align="center">
+  💻 Informática · Sistemas · Desarrollo · Inteligencia Artificial
+</h3>
+
+<p align="center">
   <a href="https://github.com/FcoJavierPerezHdez">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=42&lines=%3E+_Administraci%C3%B3n+de+Sistemas+%26+Redes+(SMR+%2B+ASIR);%3E+_Especializaci%C3%B3n+en+Inteligencia+Artificial+%26+Big+Data;%3E+_Desarrollo+Web+Full+Stack+%26+Bases+de+Datos;%3E+_Automatizaci%C3%B3n%2C+Datos+e+Infraestructura+Tecnol%C3%B3gica" alt="Terminal Typing Animation" />
+    <img src="https://img.shields.io/badge/GitHub-FcoJavierPerezHdez-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/SMR-Completado-0EA5E9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ASIR-Completado-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IA%20%26%20Big%20Data-En%20curso-A855F7?style=for-the-badge" />
+</p>
+
+---
+
+<!-- ===================================================== -->
+<!--                      ABOUT ME                          -->
+<!-- ===================================================== -->
+
+## 👨‍💻 Sobre mí | About me
+
+Soy un apasionado de la tecnología, la informática y el desarrollo de nuevas soluciones.
+
+Mi trayectoria comenzó con los fundamentos de los sistemas informáticos y las redes, continuó con la administración de sistemas y actualmente se orienta hacia la Inteligencia Artificial y el Big Data.
+
+Me gusta aprender experimentando, desarrollar proyectos propios y descubrir nuevas tecnologías que permitan resolver problemas reales.
+
+🎯 Mi objetivo es seguir creciendo en el sector tecnológico, combinando conocimientos de infraestructura, programación, automatización y análisis de datos.
+
+<details>
+<summary>🇬🇧 Read in English</summary>
+
+I am passionate about technology, computer systems and software development.
+
+My academic journey started with computer systems and networking, continued with system administration, and is now moving towards Artificial Intelligence and Big Data.
+
+I enjoy learning by building projects, exploring new technologies and developing solutions to real-world problems.
+
+My goal is to keep growing in the technology industry, combining infrastructure, programming, automation and data analysis.
+
+</details>
+
+---
+
+<!-- ===================================================== -->
+<!--                     EDUCATION                           -->
+<!-- ===================================================== -->
+
+## 🎓 Mi trayectoria académica
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-SMR-0EA5E9?style=for-the-badge" />
+  &nbsp; ➜ &nbsp;
+  <img src="https://img.shields.io/badge/02-ASIR-6366F1?style=for-the-badge" />
+  &nbsp; ➜ &nbsp;
+  <img src="https://img.shields.io/badge/03-IA%20%26%20BIG%20DATA-A855F7?style=for-the-badge" />
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>🖥️ SMR</h3>
+      <b>Sistemas Microinformáticos y Redes</b>
+      <br/><br/>
+      Fundamentos de informática, hardware, sistemas operativos y redes.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Estado-Finalizado-22C55E?style=flat-square" />
+    </td>
+    <td align="center" width="33%">
+      <h3>⚙️ ASIR</h3>
+      <b>Administración de Sistemas Informáticos en Red</b>
+      <br/><br/>
+      Administración de servidores, redes, bases de datos y servicios.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Estado-Finalizado-22C55E?style=flat-square" />
+    </td>
+    <td align="center" width="33%">
+      <h3>🧠 IA & BIG DATA</h3>
+      <b>Curso de especialización</b>
+      <br/><br/>
+      Inteligencia Artificial, análisis de datos y nuevas tecnologías.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Estado-En%20curso-A855F7?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- ===================================================== -->
+<!--                  TECHNOLOGIES                           -->
+<!-- ===================================================== -->
+
+## 🛠️ Tecnologías y herramientas
+
+Estas son algunas de las tecnologías y herramientas con las que he trabajado durante mi formación y proyectos.
+
+### 💻 Sistemas operativos y administración
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,bash" />
+</p>
+
+### 🌐 Desarrollo y programación
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,php,python" />
+</p>
+
+### 🗄️ Bases de datos
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### 🔧 Herramientas de desarrollo
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### 🔐 Redes, seguridad y administración
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
+  <img src="https://img.shields.io/badge/rsync-216B9A?style=for-the-badge&logoColor=white" />
+</p>
+
+### 🧠 Inteligencia Artificial & Big Data
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Big%20Data-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Analysis-0891B2?style=for-the-badge" />
+</p>
+
+---
+
+<!-- ===================================================== -->
+<!--                    PROJECTS                             -->
+<!-- ===================================================== -->
+
+## 🚀 Proyectos destacados
+
+Me gusta aplicar los conocimientos adquiridos en proyectos prácticos y seguir desarrollando nuevas ideas.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Portfolio</h3>
+      <a href="https://github.com/FcoJavierPerezHdez/portafolio">
+        <img src="https://img.shields.io/badge/VER%20PROYECTO-00A6ED?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+      <br/><br/>
+      Portfolio web personal para presentar proyectos y conocimientos.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ Presupuestos PCs</h3>
+      <a href="https://github.com/FcoJavierPerezHdez/Presupuestos_PCs">
+        <img src="https://img.shields.io/badge/VER%20PROYECTO-00A6ED?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+      <br/><br/>
+      Proyecto relacionado con la elaboración de presupuestos de equipos informáticos.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💾 Copias de seguridad multicapa</h3>
+      <a href="https://github.com/FcoJavierPerezHdez/Sistemas-de-Copias-de-Seguridad-Automatizadas-Multicapa">
+        <img src="https://img.shields.io/badge/VER%20PROYECTO-00A6ED?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+      <br/><br/>
+      Proyecto centrado en la automatización y organización de copias de seguridad mediante una estrategia multicapa.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔧 PC Tools</h3>
+      <a href="https://github.com/FcoJavierPerezHdez/PC_Tools_Gu-a">
+        <img src="https://img.shields.io/badge/VER%20PROYECTO-00A6ED?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+      <br/><br/>
+      Repositorio de herramientas y recursos relacionados con informática.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Proyecto web PHP</h3>
+      <a href="https://github.com/FcoJavierPerezHdez/TRABAJOFINALLAWPHPCONSERGIO">
+        <img src="https://img.shields.io/badge/VER%20PROYECTO-00A6ED?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+      <br/><br/>
+      Proyecto final de desarrollo web.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 IA, Big Data y análisis de datos</h3>
+      <a href="https://github.com/FcoJavierPerezHdez?tab=repositories">
+        <img src="https://img.shields.io/badge/EXPLORAR%20PROYECTOS-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+      <br/><br/>
+      Proyectos académicos relacionados con sistemas expertos, análisis exploratorio de datos y nuevas aplicaciones de inteligencia artificial.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/FcoJavierPerezHdez?tab=repositories">
+    <img src="https://img.shields.io/badge/VER%20TODOS%20MIS%20REPOSITORIOS-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<!-- ===================================================== -->
+<!--                  GITHUB STATISTICS                      -->
+<!-- ===================================================== -->
+
+## 📊 Estadísticas de GitHub
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FcoJavierPerezHdez&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FcoJavierPerezHdez&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=FcoJavierPerezHdez&theme=tokyonight&hide_border=true" />
+</p>
+
+### 📈 Actividad de contribución
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=FcoJavierPerezHdez&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+---
+
+<!-- ===================================================== -->
+<!--                    CURRENT FOCUS                         -->
+<!-- ===================================================== -->
+
+## 🎯 Actualmente aprendiendo y explorando
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h2>🤖</h2>
+      <b>Inteligencia Artificial</b>
+      <br/><br/>
+      Explorando nuevas aplicaciones y sistemas inteligentes.
+    </td>
+    <td align="center" width="33%">
+      <h2>📊</h2>
+      <b>Big Data</b>
+      <br/><br/>
+      Análisis, tratamiento y extracción de información de datos.
+    </td>
+    <td align="center" width="33%">
+      <h2>⚡</h2>
+      <b>Automatización</b>
+      <br/><br/>
+      Creación de procesos y soluciones tecnológicas eficientes.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <h2>🖥️</h2>
+      <b>Administración de sistemas</b>
+      <br/><br/>
+      Infraestructuras, servidores y servicios de red.
+    </td>
+    <td align="center" width="33%">
+      <h2>💻</h2>
+      <b>Desarrollo de aplicaciones</b>
+      <br/><br/>
+      Programación y creación de herramientas propias.
+    </td>
+    <td align="center" width="33%">
+      <h2>☁️</h2>
+      <b>Infraestructura tecnológica</b>
+      <br/><br/>
+      Nuevas tecnologías y soluciones de sistemas.
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- ===================================================== -->
+<!--                       CONTACT                           -->
+<!-- ===================================================== -->
+
+## 📬 Conectemos
+
+Estoy abierto a conectar con profesionales, desarrolladores y personas apasionadas por la tecnología.
+
+<p align="center">
+  <a href="https://github.com/FcoJavierPerezHdez">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
-  <br/>
+  <a href="https://www.linkedin.com/in/TU_USUARIO_LINKEDIN/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 
-  <!-- BADGES DE IDENTIDAD Y ESTADO -->
-  <p>
-    <img src="https://img.shields.io/badge/Focus-AI_%26_Big_Data-8B5CF6?style=for-the-badge&logo=python&logoColor=white" alt="Focus AI & Big Data" />
-    <img src="https://img.shields.io/badge/Core-SysAdmin_%26_Networks-0284C7?style=for-the-badge&logo=linux&logoColor=white" alt="SysAdmin & Networks" />
-    <img src="https://img.shields.io/badge/Dev-Full_Stack_%26_Data-06B6D4?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Full Stack & Data" />
-    <img src="https://img.shields.io/badge/Status-Building_%26_Learning-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Status Building & Learning" />
-  </p>
+  <a href="mailto:TU_CORREO@EJEMPLO.COM">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-  <!-- PRESENTACIÓN BILINGÜE (ES / EN) -->
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <strong>🇪🇸 Español</strong><br/>
-        <sub>Técnico en <strong>SMR</strong> y <strong>ASIR</strong>, actualmente especializándome en <strong>Inteligencia Artificial y Big Data</strong>. Apasionado por unir la administración de sistemas y redes con el desarrollo de software, el análisis de datos y la automatización.</sub>
-      </td>
-      <td width="50%" valign="top">
-        <strong>🇬🇧 English</strong><br/>
-        <sub><strong>IT Systems & Network Administrator (SMR & ASIR)</strong> currently specializing in <strong>Artificial Intelligence & Big Data</strong>. Passionate about bridging robust infrastructure with full-stack development, data engineering, and automation.</sub>
-      </td>
-    </tr>
-  </table>
+---
 
-</div>
+<!-- ===================================================== -->
+<!--                       FOOTER                            -->
+<!-- ===================================================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:38bdf8,100:090d16&height=2" alt="Divider" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=120&section=footer" width="100%" />
+</p>
 
-## `01 // SOBRE MÍ` · Perfil & Trayectoria
+<h3 align="center">
+  💡 "El conocimiento se construye, la innovación se desarrolla y el futuro se programa."
+</h3>
 
-Mi evolución profesional nace de una base técnica sólida en infraestructura y crece hacia el desarrollo inteligente basado en datos:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=FcoJavierPerezHdez&style=for-the-badge&color=2563EB&label=VISITAS+AL+PERFIL" />
+</p>
 
-- **Sistemas Microinformáticos y Redes (SMR):** Fundamentos de arquitectura hardware, mantenimiento y reparación de equipos, redes locales y administración de entornos cliente.
-- **Administración de Sistemas Informáticos en Red (ASIR):** Gestión avanzada de servidores Linux y Windows, despliegue de servicios en red, virtualización, seguridad, bases de datos relacionales y desarrollo de aplicaciones web.
-- **Especialización en Inteligencia Artificial y Big Data *(En curso)*:** Tratamiento y análisis de datos a escala, procesamiento distribuido, modelos de aprendizaje automático y automatización de flujos de trabajo.
-
-```yaml
-sysadmin_&_ai_profile:
-  user: "FcoJavierPerezHdez"
-  academic_path:
-    - "Grado Medio en Sistemas Microinformáticos y Redes (SMR)"
-    - "Grado Superior en Administración de Sistemas Informáticos en Red (ASIR)"
-    - "Curso de Especialización en Inteligencia Artificial y Big Data [ACTIVE]"
-  core_pillars:
-    - "Administración de Sistemas, Redes y Mantenimiento Hardware"
-    - "Desarrollo Web Full Stack & Arquitectura de Software"
-    - "Bases de Datos, Análisis y Tratamiento de Datos"
-    - "Inteligencia Artificial, Big Data y Automatización"
-  mindset: "Aprendizaje continuo · Código limpio · Resolución práctica de problemas"
+<p align="center">
+  <b>Gracias por visitar mi perfil. ¡Nos vemos en el código! 👨‍💻</b>
+</p>
